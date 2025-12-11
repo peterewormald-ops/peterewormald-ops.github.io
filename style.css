@@ -1,0 +1,48 @@
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+/* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
+
+h1, h2 {
+  font-weight: 400;
+  font-style: normal;
+  font-family: Fascinate;
+
+}
+
+body {
+	background-color: #f8ecc4;
+	color: #403a21;
+}
+
+.orange {background-color: #e79950;}
+.logo {color:#a55652;
+  font-weight: 400;
+  font-family: Fascinate; }
+
+.splash { 
+	background-image: url("splashcollage.png");
+	padding-top: 100px;
+    padding-bottom: 100px;
+    background-size: cover;                     
+    background-repeat: no-repeat;
+    
+}
+
+.herotext {text-align:center;}
+
+.carousel-item {height: 500px}
+
+.carosel {object-fit:cover;
+  display: block;
+  width: 40%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.aboutcolor {
+color: #403a21;
+background-color:#403a21;
+}
+
+.headpad {margin-top: 1em}
+.backpad {padding-bottom: 1em}
+.megabackpad {padding-bottom: 10em}
